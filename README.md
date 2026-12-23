@@ -3,7 +3,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:123456,100:0891B2&height=230&section=header&text=Jean%20Anderson%20Benito&fontSize=39&fontColor=FFFFFF&fontAlignY=34&desc=Systems%20Engineering%20%7C%20UNMSM&descAlignY=54&descSize=17"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,45:123456,100:0891B2&height=230&section=header&text=Jean%20Anderson%20Benito%20Sullo&fontSize=36&fontColor=FFFFFF&fontAlignY=34&desc=Systems%20Engineering%20%7C%20UNMSM&descAlignY=54&descSize=17"/>
 
 <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=16&duration=3500&pause=1800&color=0891B2&center=true&vCenter=true&width=650&lines=Software+Engineering;Artificial+Intelligence;IT+Management;Scientific+Research" alt="Áreas de interés"/>
 
@@ -85,7 +85,7 @@ Facultad de Ingeniería de Sistemas e Informática.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:0891B2,100:0D1117&height=2"/>
 
-<!-- ═══════════ INTERESES ═══════════ -->
+<!-- ═══════════ ÁREAS DE INTERÉS ═══════════ -->
 
 ## 02 · Áreas de interés
 
@@ -94,6 +94,7 @@ Facultad de Ingeniería de Sistemas e Informática.
 <td width="50%" align="center" valign="top">
 
 <br>
+
 <img src="https://img.icons8.com/fluency-systems-regular/96/0891B2/artificial-intelligence.png" width="54" alt="Inteligencia artificial"/>
 
 <h3>Inteligencia artificial</h3>
@@ -106,6 +107,7 @@ Facultad de Ingeniería de Sistemas e Informática.
 <td width="50%" align="center" valign="top">
 
 <br>
+
 <img src="https://img.icons8.com/fluency-systems-regular/96/0891B2/source-code.png" width="54" alt="Software"/>
 
 <h3>Ingeniería de software</h3>
@@ -120,6 +122,7 @@ Facultad de Ingeniería de Sistemas e Informática.
 <td width="50%" align="center" valign="top">
 
 <br>
+
 <img src="https://img.icons8.com/fluency-systems-regular/96/0891B2/network.png" width="54" alt="Gestión de TI"/>
 
 <h3>Gestión de TI</h3>
@@ -132,6 +135,7 @@ Facultad de Ingeniería de Sistemas e Informática.
 <td width="50%" align="center" valign="top">
 
 <br>
+
 <img src="https://img.icons8.com/fluency-systems-regular/96/0891B2/microscope.png" width="54" alt="Investigación"/>
 
 <h3>Investigación científica</h3>
@@ -148,7 +152,7 @@ Facultad de Ingeniería de Sistemas e Informática.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:0891B2,100:0D1117&height=2"/>
 
-<!-- ═══════════ TECNOLOGÍAS ═══════════ -->
+<!-- ═══════════ FORMACIÓN TECNOLÓGICA ═══════════ -->
 
 ## 03 · Formación tecnológica
 
@@ -201,7 +205,7 @@ Facultad de Ingeniería de Sistemas e Informática.
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:0D1117,50:0891B2,100:0D1117&height=2"/>
 
-<!-- ═══════════ ROADMAP ═══════════ -->
+<!-- ═══════════ ROADMAP 2027 ═══════════ -->
 
 ## 04 · Roadmap 2027
 
@@ -237,6 +241,7 @@ Facultad de Ingeniería de Sistemas e Informática.
 
 <img src="https://img.icons8.com/fluency-systems-regular/48/0891B2/module.png" width="36" alt="Prototipo I"/>
 
+<br>
 <sub>PROJECT / 001</sub>
 
 <h3>Prototipo tecnológico I</h3>
@@ -253,6 +258,7 @@ Proyecto de aplicación académica.
 
 <img src="https://img.icons8.com/fluency-systems-regular/48/0891B2/module.png" width="36" alt="Prototipo II"/>
 
+<br>
 <sub>PROJECT / 002</sub>
 
 <h3>Prototipo tecnológico II</h3>
@@ -295,4 +301,5 @@ Proyecto de aplicación académica.
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:123456,100:0D1117&height=100&section=footer"/>
 
 </div>
+
 
